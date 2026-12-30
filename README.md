@@ -4,7 +4,11 @@
 
 An unofficial visual overlay editor for **LiveSplit** and **OBS Studio** (Windows). Arrange your timer, splits, and run stats directly in a browser, then display them in OBS as a single Browser source.
 
-<!-- Hero image: Drag and drop your main screenshot or GIF here on GitHub -->
+
+<img width="960" height="540" alt="SplitBezel-Create-v4-960" src="https://github.com/user-attachments/assets/14f3d1c4-5589-4ea2-97d5-0955c90e2414" />
+
+<img width="1583" height="893" alt="Celestial Astrolabe" src="https://github.com/user-attachments/assets/afe04a33-2602-4d09-be68-b993b280607e" />
+
 
 ## Quick Start
 
@@ -46,7 +50,6 @@ An unofficial visual overlay editor for **LiveSplit** and **OBS Studio** (Window
 
 ---
 
-<details>
 <summary><strong>Editor Guide</strong></summary>
 
 ### Preview & Data
@@ -58,6 +61,12 @@ An unofficial visual overlay editor for **LiveSplit** and **OBS Studio** (Window
 - Create a blank layout from the header.
 - The library includes `Classic`, `4:3`, `Sample 1`, `Sample 2`, and `Sample 3`, along with your saved layouts and reusable components.
 - Applying a built-in layout or component can be undone (`Ctrl+Z`). Opening a saved layout switches the undo history, so save unsaved changes first.
+
+
+<img width="1593" height="898" alt="Bright Minimal" src="https://github.com/user-attachments/assets/61abe72c-c2cd-424b-b2c0-8ff3c2539d53" />
+
+<img width="1580" height="872" alt="Dark Blue" src="https://github.com/user-attachments/assets/77823f8f-2ac0-4941-a369-9989f93a6699" />
+
 
 ### Canvas & Shortcuts
 - Use the left panel to inspect and select parent/child layers, and the center canvas to add, move, and resize elements.
@@ -85,7 +94,7 @@ An unofficial visual overlay editor for **LiveSplit** and **OBS Studio** (Window
 - **Category & Records:** Set game/category aliases, WR, and WR holder (optional configuration files for auto-fetching are not bundled).
 - **Settings:** Switch editor language (Auto / 日本語 / English, saved per browser) and toggle external input reception (per PC, off by default). The editor's input demo is for preview only.
 
-</details>
+---
 
 <details>
 <summary><strong>Saving, Backup & Updating</strong></summary>

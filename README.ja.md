@@ -4,7 +4,7 @@
 
 **LiveSplit** と **OBS Studio** 向けの非公式オーバーレイエディター（Windows 用）です。ブラウザー上でタイマー・区間表・記録を自由に配置し、OBS には 1 つのブラウザソースとしてまとめて表示できます。
 
-<!-- メイン画像：GitHub 上でドラッグ＆ドロップしてスクリーンショットまたは GIF を挿入 -->
+<img width="1280" height="720" alt="SplitBezel-Create-v4-1280" src="https://github.com/user-attachments/assets/28e56de5-4639-49e2-b91b-c3f8d1b249ec" />
 
 ## かんたん導入
 

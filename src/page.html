@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>SplitBezel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101315;color:#e4eaec;font:13px "Segoe UI","Yu Gothic UI",sans-serif;--a:#80dfc8;--edge:#30383d;min-width:960px}header,footer,nav,.line{display:flex;align-items:center;gap:7px}header,footer,aside{background:#191e21}header{height:56px;padding:0 16px;border-bottom:1px solid var(--edge)}header b{font-size:17px}header b:before{content:"◩";color:var(--a);margin-right:9px}small,footer,p{color:#9fadb5}small{font-size:11px}p{line-height:1.8}button,select,input{font:inherit;color:inherit;background:#252c30;border:1px solid #394347;border-radius:5px;padding:6px 9px;min-width:0}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--a)}button:disabled{opacity:.42}button.active,.active{color:#10251f;background:var(--a);font-weight:700}.grow{flex:1}main{display:grid;grid-template-columns:235px 1fr 267px;height:calc(100vh - 56px)}aside{padding:13px;overflow:auto}section{display:flex;flex-direction:column;min-width:0;background:radial-gradient(#25292b .65px,transparent .9px) 0 0/18px 18px}nav{padding:10px;flex-wrap:wrap}footer{padding:10px;font-size:12px}#workspace{overflow:auto;flex:1;display:flex}#sheet{margin:auto;flex:none}#stage{position:relative;width:1920px;height:1080px;transform-origin:top left;overflow:hidden;background:#17191a;box-shadow:0 8px 75px #0009;user-select:none;touch-action:none;font:600 20px "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+#tree{margin-top:14px}.branch{display:flex;align-items:center;height:30px;border-radius:4px;gap:6px;cursor:pointer}.branch:hover{background:#293134}.branch.sel{background:#29423e;color:var(--a)}.branch span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1}.branch i{color:var(--a);font-style:normal}.branch.off{color:#89969d}.branch small{padding-right:4px}.branch.blocked{outline:1px solid #ffb174}
+label{display:grid;grid-template-columns:87px 1fr;align-items:center;gap:6px;margin:8px 0;color:#bac8ce}label>*{color:white}h3{font-size:12px;color:var(--a);margin-top:20px;padding-top:12px;border-top:1px solid var(--edge)}h2{font-size:17px;overflow-wrap:anywhere}.line{flex-wrap:wrap}.line>*{flex:auto}.box{position:absolute;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}.box>*{pointer-events:none}.guides .box{outline:1.5px solid #bde2df30;outline-offset:-1px}.box:hover{box-shadow:inset 0 0 0 2px #bde2df99}.outline{position:absolute;pointer-events:none;border:3px solid var(--a);z-index:4}.handle{position:absolute;pointer-events:auto;background:var(--a);width:17px;height:17px;border:2px solid #142b25;border-radius:4px;transform:translate(-50%,-50%)}.grip{position:absolute;z-index:3}.grip:hover{background:#80dfc86b}.box.split{display:block}.split div{display:flex;align-items:center;gap:12px;padding:0 6px;border-top:1px solid #363537}.split span{margin-left:auto}#msg{color:#ffc47d}#context{position:fixed;z-index:10;padding:6px;background:#22292c;border:1px solid #51635e;box-shadow:0 5px 24px #0009;border-radius:8px}#context button{display:block;width:100%;text-align:left;border:none}#context button:hover{background:#38504b}
+
+#dest{max-width:145px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.branch.container{color:#9ce4d2;font-weight:bold;background:#20302e;border-radius:4px;margin-top:3px}
+.branch.container.sel{background:#365d53;outline:1px solid var(--a)}
+.branch:not(.container) i{color:#97bddb}
+.guides .box.container{outline:2px dashed #80dfc885;outline-offset:-2px}
+.outline.container{border-style:dashed}
+#props .line select{width:105px}
+#props .error{color:#ffc47d}
+@media(max-width:1160px){#dest{display:none}}
+body.preview aside,body.preview nav{visibility:hidden;pointer-events:none}body.preview header button:not(#glass):not(#preview):not(#clearRun):not(#lss){display:none}
+body.preview #stage{pointer-events:none}
+#source{max-width:55%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1200px){header small{display:none}header{gap:3px;padding:0 5px}header button{padding:5px}}
+.branch[draggable=true]{cursor:grab}body.moving .grip,body.moving .handle{pointer-events:none}.box{pointer-events:auto}body.preview .box{pointer-events:none}#stage{background:transparent}
+body.glass #sheet{background:repeating-conic-gradient(#485056 0% 25%,#30383d 0% 50%) 0 0/24px 24px}
+body.glass .gameLayer .box>*{visibility:hidden}
+body.obs,body.obs main,body.obs section,body.obs #workspace,body.obs #sheet{display:block!important;position:absolute!important;inset:0!important;margin:0!important;padding:0!important;width:var(--width7,1920px)!important;height:var(--height7,1080px)!important;overflow:hidden!important;background:transparent!important}
+body.obs header,body.obs aside,body.obs nav,body.obs footer,body.obs .gameLayer .box>*{display:none!important}
+body.obs #stage{transform:none!important;box-shadow:none}
+body.obs #stage:not(.ready){visibility:hidden}
+header{flex-wrap:wrap;height:auto;min-height:56px}
+</style>
+<header><b>SplitBezel</b><small>0.8.0</small><div class=grow></div><button id=live hidden>実データ</button><button id=lss>Splits を開く</button><select hidden id=method><option value="RealTime">RTA</option><option value="GameTime">IGT</option></select><select id=position hidden style="max-width:155px"></select><button hidden id=clearRun>見本へ</button><button id=glass hidden>透過を確認</button><button id=preview>配信プレビュー</button><button id=undo>↶ 戻す</button><button id=redo>↷ やり直す</button><button id=blank title="現在の配置を白紙にします。元に戻す操作が可能です">白紙</button><button id=preset>ライブラリ</button><button id=load>配置を開く</button><button class=active id=save>配置を保存</button></header>
+<main><aside><div class=line><b>レイヤー</b><button id=group>＋ グループ</button></div><div id=tree></div><p id="hint8"></p></aside>
+<section><nav><select id=kind></select><button id=add class=active>＋ 要素を追加</button><small id=dest></small><button id=theme>配色</button><div class=grow></div><select id=zoom><option value="0">ズーム: 全体</option><option value=".5">50%</option><option value=".75">75%</option><option value="1">100%</option></select></nav><div id=workspace><div id=sheet><div id=stage></div></div></div><footer><span id=msg class=grow></span><small id=source>見本データ</small></footer></section>
+<aside id=props></aside></main><div id=context hidden></div><template id=scene>
+
+<svg viewBox="0 0 1632 918" width="100%" height="100%" preserveAspectRatio="none">
+<defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#20465d"/><stop offset=".42" stop-color="#79a8b0"/><stop offset=".69" stop-color="#f6c995"/><stop offset="1" stop-color="#a07263"/></linearGradient><radialGradient id=glow><stop stop-color="#fff5ca"/><stop offset="1" stop-color="#ffba73" stop-opacity="0"/></radialGradient></defs>
+<path fill="url(#sky)" d="M0 0H1632V918H0Z"/><circle cx="1120" cy="484" r="460" fill="url(#glow)"/><circle cx="1120" cy="484" r="78" fill="#fff4cb"/>
+<path fill="#788e98" d="M0 565L280 365 350 412 493 320 723 528 845 462 960 540 1100 520 1240 570 1490 350 1632 440V918H0Z"/>
+<path fill="#d4dfdf" d="M350 412L493 320 605 421 498 376 460 400 450 380Z"/>
+<path fill="#486b78" d="M0 409L315 566 457 525 777 676 922 590 1060 648 1410 502 1632 366V918H0Z"/>
+<path fill="#294a53" d="M0 480L170 573 270 590 500 720 810 800 1070 736 1370 620 1632 560V918H0Z"/>
+<path fill="#132d36" d="M0 616L224 700 359 718 702 875 980 918H0ZM1632 636L1360 745 1260 736 1040 866 850 918H1632Z"/>
+<g fill="#122b34" id=trees></g><g fill="#e9f3ef" font-family="Segoe UI" text-anchor="middle"><text x="816" y="195" letter-spacing="10" font-size="24">GAME CAPTURE</text><text x="816" y="235" font-size="18" letter-spacing="4" opacity=".68">1632 × 918</text></g></svg></template><script src=engine></script><script src=data></script><script src=render></script><script src=move></script><script src=studio></script><script src=pad></script><script src=live></script></html>

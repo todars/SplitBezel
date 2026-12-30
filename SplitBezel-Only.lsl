@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Layout version="1.6.1">
+  <Mode>Vertical</Mode>
+  <X>1724</X>
+  <Y>114</Y>
+  <VerticalWidth>265</VerticalWidth>
+  <VerticalHeight>850</VerticalHeight>
+  <HorizontalWidth>-1</HorizontalWidth>
+  <HorizontalHeight>-1</HorizontalHeight>
+  <Settings>
+    <TextColor>FFF7F7F7</TextColor>
+    <BackgroundColor>FF181818</BackgroundColor>
+    <BackgroundColor2>00000000</BackgroundColor2>
+    <ThinSeparatorsColor>FF3E3E3E</ThinSeparatorsColor>
+    <SeparatorsColor>FF9E9E9E</SeparatorsColor>
+    <PersonalBestColor>FF29B6F6</PersonalBestColor>
+    <AheadGainingTimeColor>FF29B6F6</AheadGainingTimeColor>
+    <AheadLosingTimeColor>FF29B6F6</AheadLosingTimeColor>
+    <BehindGainingTimeColor>FFFFAF00</BehindGainingTimeColor>
+    <BehindLosingTimeColor>FFFFAF00</BehindLosingTimeColor>
+    <BestSegmentColor>FFFFEB3B</BestSegmentColor>
+    <UseRainbowColor>False</UseRainbowColor>
+    <NotRunningColor>FF9E9E9E</NotRunningColor>
+    <PausedColor>FF9E9E9E</PausedColor>
+    <TextOutlineColor>FF141414</TextOutlineColor>
+    <ShadowsColor>002C2C2C</ShadowsColor>
+    <TimesFont><![CDATA[AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0ZW0uRHJhd2luZy5Gb250BAAAAAROYW1lBFNpemUFU3R5bGUEVW5pdAEABAQLGFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQIAAAAbU3lzdGVtLkRyYXdpbmcuR3JhcGhpY3NVbml0AgAAAAIAAAAGAwAAABlTZWdvZSBVSSBWYXJpYWJsZSBEaXNwbGF5AADwQQX8////GFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQEAAAAHdmFsdWVfXwAIAgAAAAAAAAAF+////xtTeXN0ZW0uRHJhd2luZy5HcmFwaGljc1VuaXQBAAAAB3ZhbHVlX18ACAIAAAACAAAACw==]]></TimesFont>
+    <TimerFont><![CDATA[AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0ZW0uRHJhd2luZy5Gb250BAAAAAROYW1lBFNpemUFU3R5bGUEVW5pdAEABAQLGFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQIAAAAbU3lzdGVtLkRyYXdpbmcuR3JhcGhpY3NVbml0AgAAAAIAAAAGAwAAABlTZWdvZSBVSSBWYXJpYWJsZSBEaXNwbGF5HccxQgX8////GFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQEAAAAHdmFsdWVfXwAIAgAAAAEAAAAF+////xtTeXN0ZW0uRHJhd2luZy5HcmFwaGljc1VuaXQBAAAAB3ZhbHVlX18ACAIAAAACAAAACw==]]></TimerFont>
+    <TextFont><![CDATA[AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0ZW0uRHJhd2luZy5Gb250BAAAAAROYW1lBFNpemUFU3R5bGUEVW5pdAEABAQLGFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQIAAAAbU3lzdGVtLkRyYXdpbmcuR3JhcGhpY3NVbml0AgAAAAIAAAAGAwAAAB9TZWdvZSBVSSBWYXJpYWJsZSBEaXNwbGF5IFNlbWliAADwQQX8////GFN5c3RlbS5EcmF3aW5nLkZvbnRTdHlsZQEAAAAHdmFsdWVfXwAIAgAAAAAAAAAF+////xtTeXN0ZW0uRHJhd2luZy5HcmFwaGljc1VuaXQBAAAAB3ZhbHVlX18ACAIAAAACAAAACw==]]></TextFont>
+    <AlwaysOnTop>True</AlwaysOnTop>
+    <ShowBestSegments>True</ShowBestSegments>
+    <AntiAliasing>True</AntiAliasing>
+    <DropShadows>False</DropShadows>
+    <BackgroundType>SolidColor</BackgroundType>
+    <ImageOpacity>0.51</ImageOpacity>
+    <ImageBlur>0</ImageBlur>
+    <Opacity>1</Opacity>
+    <MousePassThroughWhileRunning>False</MousePassThroughWhileRunning>
+  </Settings>
+  <Components>
+    <Component>
+      <Path>LiveSplit.SplitBezel.dll</Path>
+      <Settings />
+    </Component>
+  </Components>
+</Layout>

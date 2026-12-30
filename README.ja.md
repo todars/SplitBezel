@@ -4,7 +4,11 @@
 
 **LiveSplit** と **OBS Studio** 向けの非公式オーバーレイエディター（Windows 用）です。ブラウザー上でタイマー・区間表・記録を自由に配置し、OBS には 1 つのブラウザソースとしてまとめて表示できます。
 
+
 <img width="1280" height="720" alt="SplitBezel-Create-v4-1280" src="https://github.com/user-attachments/assets/28e56de5-4639-49e2-b91b-c3f8d1b249ec" />
+
+<img width="1583" height="893" alt="Celestial Astrolabe" src="https://github.com/user-attachments/assets/4ed179f7-4883-4e8c-827b-c8835d5c3674" />
+
 
 ## かんたん導入
 
@@ -58,6 +62,12 @@
 - 白紙の配置はヘッダーから作成します。
 - ライブラリには `Classic`・`4:3`・`Sample 1`・`Sample 2`・`Sample 3` のほか、保存済み配置や部品が入っています。
 - 初期配置・部品の適用は `Ctrl+Z` で戻せます。保存済み配置を開くと編集履歴が切り替わるため、未保存の変更は先に退避してください。
+
+
+<img width="1593" height="898" alt="Bright Minimal" src="https://github.com/user-attachments/assets/bb854460-398f-4038-80ce-c86efb9e3cc3" />
+
+<img width="2124" height="1197" alt="Classic 4_3" src="https://github.com/user-attachments/assets/d2efc2a4-6f31-4990-9f70-8a8c70d0f608" />
+
 
 ### キャンバス操作とショートカット
 - 左のレイヤー欄で親子構造を選択し、中央のキャンバスで追加・移動・リサイズを行います。
